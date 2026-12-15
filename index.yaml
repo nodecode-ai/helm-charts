@@ -1,0 +1,19 @@
+apiVersion: v1
+entries:
+  nodecode:
+  - apiVersion: v2
+    appVersion: 0.1.20
+    created: "2026-12-15T07:35:32.567510367Z"
+    description: A self-modifying coding agent that runs in one process and keeps
+      what it learns
+    digest: 9982110b3337c12fdc7eacf9c48a311005fe37e721aa1e0e5034941ce3cca9c4
+    home: https://nodecode.ai
+    icon: https://nodecode.ai/icon.svg
+    name: nodecode
+    sources:
+    - https://github.com/nodecode-ai/nodecode
+    type: application
+    urls:
+    - https://nodecode-ai.github.io/helm-charts/nodecode-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-15T07:35:32.567199586Z"
