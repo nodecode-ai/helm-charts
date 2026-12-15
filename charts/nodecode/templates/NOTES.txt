@@ -1,0 +1,7 @@
+Nodecode is running in namespace {{ .Release.Namespace }}.
+
+Open a shell on the organism (setup runs here on first launch):
+
+  kubectl exec -it deploy/{{ include "nodecode.fullname" . }} -n {{ .Release.Namespace }} -- nodecode
+
+Nodecode's home is /home/nodecode{{ if .Values.persistence.enabled }}, stored on the {{ include "nodecode.fullname" . }} PersistentVolumeClaim{{ else }} in an emptyDir volume that is lost when the pod restarts{{ end }}.

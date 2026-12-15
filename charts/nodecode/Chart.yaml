@@ -1,0 +1,10 @@
+apiVersion: v2
+name: nodecode
+description: A self-modifying coding agent that runs in one process and keeps what it learns
+type: application
+version: 0.1.0
+appVersion: "0.1.20"
+home: https://nodecode.ai
+icon: https://nodecode.ai/icon.svg
+sources:
+  - https://github.com/nodecode-ai/nodecode

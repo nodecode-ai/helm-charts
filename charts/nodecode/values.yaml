@@ -1,0 +1,32 @@
+# Default values for the Nodecode chart.
+
+nameOverride: ""
+fullnameOverride: ""
+
+image:
+  repository: foresightlabs/nodecode
+  tag: "0.1.20"
+  pullPolicy: IfNotPresent
+
+# Environment variables for the nodecode process, as name: value pairs.
+# See https://nodecode.ai/docs/environment
+env: {}
+#  NODECODE_API_KEY: sk-nc-...
+
+# Additional environment variables from ConfigMaps and Secrets.
+envFrom: []
+#  - secretRef:
+#      name: nodecode-key
+
+# Nodecode keeps its config, sessions, cells and memory in /home/nodecode.
+persistence:
+  enabled: true
+  storageClass: ""
+  accessModes:
+    - ReadWriteOnce
+  size: 1Gi
+
+resources: {}
+nodeSelector: {}
+tolerations: []
+affinity: {}
